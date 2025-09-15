@@ -1,0 +1,6 @@
+@Pessoal_Controler_HostAddress = http://localhost:5173
+
+GET {{Pessoal_Controler_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
